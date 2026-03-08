@@ -1,0 +1,10 @@
+com\umbrella\productservice\controller\ProductController.class
+com\umbrella\productservice\ProductServiceApplication.class
+com\umbrella\productservice\dto\ProductDTO.class
+com\umbrella\productservice\service\ProductService.class
+com\umbrella\productservice\exception\ProductNotFoundException.class
+com\umbrella\productservice\dto\ProductDTO$ProductDTOBuilder.class
+com\umbrella\productservice\exception\GlobalExceptionHandler.class
+com\umbrella\productservice\model\Product$ProductBuilder.class
+com\umbrella\productservice\model\Product.class
+com\umbrella\productservice\repository\ProductRepository.class
